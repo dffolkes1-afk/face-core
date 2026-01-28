@@ -1,0 +1,118 @@
+# face-core
+Public-facing evaluation, display, and interaction layer driven by sovereign measurement engines.
+face-core/
+│
+├── README.md                           # face-core
+Public interface layer for sovereign evaluation systems.
+
+---
+
+## Overview
+
+FACE is the **visible layer** of a deeper sovereign system stack.
+
+It does not decide.
+It does not judge.
+It **displays truth**.
+
+FACE exists to translate complex measurement outputs
+into clear, human-readable signals without distortion.
+
+---
+
+## What FACE Does
+
+- Displays performance scores
+- Visualizes system feedback
+- Communicates status clearly
+- Provides real-time guidance signals
+- Acts as the public “mirror” for evaluation systems
+
+---
+
+## What FACE Does NOT Do
+
+- It does not calculate scores
+- It does not alter results
+- It does not store core logic
+- It does not override measurement engines
+
+FACE is a window — not the engine.
+
+---
+
+## Core Design Rule
+
+> If FACE can manipulate it, FACE must not know it.
+
+All intelligence lives upstream.
+
+---
+
+## Signals & Displays
+
+FACE presents:
+- Percentage grades
+- Stability indicators
+- Green / yellow / red feedback
+- Drift warnings
+- Performance deltas over time
+
+No hidden weighting.
+No emotional framing.
+No gamification.
+
+---
+
+## System Relationships
+
+- **NIMROD** → decision authority
+- **VoiceScore** → vocal truth input
+- **FACE** → public expression only
+
+FACE is replaceable.
+Truth engines are not.
+
+---
+
+## Governance
+
+FACE enforces:
+- Display integrity
+- Censorship resistance
+- Immutable output logs
+- Clear separation of signal vs opinion
+
+---
+
+## Status
+
+Public-facing  
+Logic-free  
+Truth-bound  
+Replaceable by design
+│
+├── foundations/
+│   ├── face-principles.md
+│   └── public-truth.md
+│
+├── displays/
+│   ├── performance-panels.md
+│   ├── score-visuals.md
+│   └── feedback-lights.md
+│
+├── interactions/
+│   ├── artist-feedback.md
+│   ├── audience-view.md
+│   └── admin-view.md
+│
+├── interfaces/
+│   ├── nimrod-interface.md
+│   └── voicescore-interface.md
+│
+├── governance/
+│   ├── display-rules.md
+│   └── censorship-resistance.md
+│
+└── public-notes/
+    └── philosophy.md
